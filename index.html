@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4d6d8">
+  <title>Paloma — Mis XV</title>
+  <meta name="description" content="¡Te invito a compartir una noche muy especial conmigo! ✨">
+  <meta property="og:title" content="Paloma — Mis XV">
+  <meta property="og:description" content="¡Te invito a compartir una noche muy especial conmigo! ✨">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:image" content="assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="632">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Cormorant+Garamond:wght@400;500;600&family=Italiana&family=Montserrat:wght@300;400;500;600;700&family=Mulish:wght@400;500;600&family=Parisienne&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/intro-mobile.jpg?v=3" media="(max-width: 799px)">
+  <link rel="preload" as="image" href="assets/intro-desktop.jpg?v=3" media="(min-width: 800px)">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="is-locked">
+  <canvas id="glitter" aria-hidden="true"></canvas>
+  <audio id="song" src="assets/cortis.mp4" loop preload="none"></audio>
+
+  <!-- ============ INTRO ============ -->
+  <div class="splash" id="splash">
+    <div class="splash__bg"></div>
+    <div class="splash__stage">
+      <h1 class="splash__name" aria-label="Paloma">
+        <span style="--i:0">P</span><span style="--i:1">a</span><span style="--i:2">l</span><span style="--i:3">o</span><span style="--i:4">m</span><span style="--i:5">a</span>
+      </h1>
+      <button type="button" class="hotspot splash__btn splash__btn--music" data-enter="music" aria-label="Entrar con música"></button>
+      <button type="button" class="hotspot splash__btn splash__btn--silent" data-enter="silent" aria-label="Entrar sin música"></button>
+    </div>
+  </div>
+
+  <button class="music-toggle" id="musicToggle" type="button" aria-label="Reproducir música" hidden><span aria-hidden="true">♫</span></button>
+
+  <main id="invitacion">
+    <!-- ============ BIENVENIDA ============ -->
+    <section class="welcome" aria-label="Bienvenida">
+      <div class="welcome__copy">
+        <p class="welcome__kicker reveal">UNA NOCHE PARA RECORDAR</p>
+        <h2 class="reveal" style="--d:.12s"><span>Quiero compartir</span><strong>mis <em>XV</em> con las<br>personas que<br>quiero.</strong></h2>
+        <p class="welcome__body reveal" style="--d:.24s">Hay momentos que se sueñan durante mucho tiempo y se guardan para siempre. Me encantaría vivir esta noche rodeada de abrazos, risas, música y todos los recuerdos que vamos a crear juntos.</p>
+      </div>
+      <div class="polaroids reveal-group" aria-label="Fotos de Paloma">
+        <figure class="polaroid polaroid--back"><img src="assets/paloma-1.jpg" alt="Paloma sentada en la escalera de un vagón antiguo" loading="lazy" decoding="async"></figure>
+        <figure class="polaroid polaroid--front"><img src="assets/paloma-2.jpg" alt="Paloma sonriendo entre estructuras blancas" loading="lazy" decoding="async"><figcaption>Paloma</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ============ CUENTA REGRESIVA ============ -->
+    <section class="art disco" data-balls="88,6,1.1;37,1,.6;8,94,.9" aria-label="Cuenta regresiva">
+      <div class="stage">
+        <img class="stage__img" src="assets/countdown.jpg" alt="La cuenta regresiva ya comenzó. Faltan para mi noche soñada." loading="lazy" decoding="async">
+        <img class="stage__shine" src="assets/countdown-reflections.jpg" alt="" aria-hidden="true" loading="lazy">
+        <div class="timer reveal" id="timer">
+          <div><strong data-t="d">00</strong><span>DÍAS</span></div>
+          <div><strong data-t="h">00</strong><span>HORAS</span></div>
+          <div><strong data-t="m">00</strong><span>MINUTOS</span></div>
+          <div><strong data-t="s">00</strong><span>SEGUNDOS</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FECHA ============ -->
+    <section class="art" aria-label="Viernes 26 de febrero de 2027, de 21 a 05 horas">
+      <div class="stage">
+        <img class="stage__img" src="assets/fecha.jpg?v=3" alt="" loading="lazy" decoding="async">
+        <p class="t t-date metal reveal">26.02.2027</p>
+        <p class="t t-month script reveal" style="--d:.15s">viernes de febrero</p>
+        <p class="t t-hour metal reveal" style="--d:.25s">21:00hs</p>
+        <p class="t t-until reveal" style="--d:.35s">HASTA LAS 05:00HS</p>
+        <button type="button" class="hotspot hs-calendar" id="calendarBtn" aria-label="Agregar al calendario"></button>
+      </div>
+    </section>
+
+    <!-- ============ UBICACIÓN ============ -->
+    <section class="venue" aria-label="Cómo llegar a Fiori Eventos">
+      <img class="venue__ball venue__ball--top" src="assets/ball-top.jpg" alt="" aria-hidden="true" loading="lazy">
+      <img class="venue__ball venue__ball--bottom" src="assets/ball-bottom.jpg" alt="" aria-hidden="true" loading="lazy">
+      <div class="venue__inner">
+        <p class="venue__eyebrow reveal">✦ &nbsp;EL LUGAR&nbsp; ✦</p>
+        <h2 class="venue__title reveal" style="--d:.1s"><span class="metal">CÓMO</span><em class="script">llegar</em></h2>
+        <a class="venue__arch reveal" style="--d:.2s" href="https://maps.app.goo.gl/6Aw5jSfyYT2NY4x87" target="_blank" rel="noopener noreferrer" aria-label="Abrir Fiori Eventos en Google Maps">
+          <span class="venue__map">
+            <iframe title="Mapa de Fiori Eventos" loading="lazy" tabindex="-1" referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Fiori%20Eventos%2C%20Mateo%20Gelves%201051%2C%20Bel%C3%A9n%20de%20Escobar&z=15&output=embed"></iframe>
+            <span class="venue__pulse" aria-hidden="true"></span>
+          </span>
+          <span class="venue__tag">TOCÁ EL MAPA</span>
+        </a>
+        <p class="venue__name reveal" style="--d:.3s"><span class="metal">FIORI</span></p>
+        <p class="venue__sub reveal" style="--d:.36s">EVENTOS</p>
+        <p class="venue__addr reveal" style="--d:.42s">Mateo Gelves 1051 · Belén de Escobar</p>
+        <div class="venue__btns reveal" style="--d:.5s">
+          <a class="pill" href="https://maps.app.goo.gl/6Aw5jSfyYT2NY4x87" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>GOOGLE MAPS</a>
+          <a class="pill" href="https://www.waze.com/ul?q=Fiori%20Eventos%2C%20Mateo%20Gelves%201051%2C%20Bel%C3%A9n%20de%20Escobar&navigate=yes" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.9 3 3 6.6 3 11c0 2 .8 3.4 1.6 4.4-.3 1.3-1 2.3-1.9 2.9 1.6.4 3.3-.1 4.4-1 1.4.7 3 1.1 4.9 1.1 5.1 0 9-3.4 9-7.9S17.1 3 12 3Zm-3 8a1.2 1.2 0 1 1 0-2.4A1.2 1.2 0 0 1 9 11Zm6 0a1.2 1.2 0 1 1 0-2.4A1.2 1.2 0 0 1 15 11Zm-3 3.8c-1.5 0-2.8-.8-3.3-2h1.3c.4.6 1.1 1 2 1s1.6-.4 2-1h1.3c-.5 1.2-1.8 2-3.3 2Z"/></svg>WAZE</a>
+        </div>
+        <button type="button" class="venue__copy reveal" style="--d:.56s" data-copy="Fiori Eventos, Mateo Gelves 1051, Belén de Escobar, Buenos Aires" data-done="DIRECCIÓN COPIADA ✓">COPIAR DIRECCIÓN</button>
+      </div>
+    </section>
+
+    <!-- ============ DRESS CODE ============ -->
+    <section class="art disco" data-balls="89,5.5,1;93,83,.8" aria-label="Dress code elegante. Solo azul, negro, plateado, dorado y blanco. Evitar rosa y champagne.">
+      <div class="stage">
+        <img class="stage__img" src="assets/dress-code.jpg?v=3" alt="" loading="lazy" decoding="async">
+        <div class="dc">
+          <p class="dc__style reveal">ELEGANTE</p>
+          <p class="dc__hint reveal" style="--d:.1s">vestite para brillar</p>
+          <p class="dc__label reveal" style="--d:.2s">SOLO ESTOS COLORES</p>
+          <ul class="dc__swatches">
+            <li class="reveal" style="--d:.28s"><i class="sw sw--azul"></i>AZUL</li>
+            <li class="reveal" style="--d:.36s"><i class="sw sw--negro"></i>NEGRO</li>
+            <li class="reveal" style="--d:.44s"><i class="sw sw--plata"></i>PLATA</li>
+            <li class="reveal" style="--d:.52s"><i class="sw sw--oro"></i>DORADO</li>
+            <li class="reveal" style="--d:.6s"><i class="sw sw--blanco"></i>BLANCO</li>
+          </ul>
+          <p class="dc__avoid reveal" style="--d:.7s">EVITAR LOS TONOS<br><span>ROSA Y CHAMPAGNE.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MÚSICA ============ -->
+    <section class="music" aria-label="Música">
+      <div class="music__copy">
+        <h2 class="reveal">LA MÚSICA TAMBIÉN<br>CUENTA ESTA HISTORIA</h2>
+        <p class="reveal" style="--d:.12s">SUMÁ ESA CANCIÓN QUE NO PUEDE FALTAR EN MI FIESTA.</p>
+        <button type="button" class="pill reveal" style="--d:.2s" id="playlistBtn" hidden>AGREGAR MI CANCIÓN</button>
+      </div>
+      <div class="turntable reveal" style="--d:.15s">
+        <img class="turntable__base" src="assets/turntable-base.webp" alt="Tocadiscos rosa" loading="lazy">
+        <img class="turntable__vinyl" src="assets/vinyl.webp" alt="" loading="lazy">
+        <img class="turntable__arm" src="assets/tonearm.webp" alt="" aria-hidden="true" loading="lazy">
+      </div>
+    </section>
+
+    <!-- ============ REGALOS ============ -->
+    <section class="art" aria-label="Regalos">
+      <div class="stage">
+        <img class="stage__img" src="assets/regalos.jpg" alt="Regalos. Lo más lindo de esta noche va a ser compartirla con vos, pero si querés hacerme un regalo..." loading="lazy" decoding="async">
+        <button type="button" class="hotspot hs-gift" data-modal="gift" aria-label="Ver datos para el regalo"></button>
+      </div>
+    </section>
+
+    <!-- ============ RSVP ============ -->
+    <section class="art art--last" aria-label="Confirmar asistencia hasta el 15 de enero">
+      <div class="stage">
+        <img class="stage__img" src="assets/rsvp.jpg?v=3" alt="¿Venís? Quiero festejar esta noche con vos." loading="lazy" decoding="async">
+        <p class="t t-deadline reveal">hasta el <b>15 de enero.</b></p>
+        <a class="hotspot hs-rsvp" id="rsvpBtn" href="#" target="_blank" rel="noopener noreferrer" aria-label="Confirmar asistencia"></a>
+      </div>
+    </section>
+
+    <footer class="bloomdate-footer" aria-label="Contacto de BloomDate">
+      <p class="bloomdate-footer__credit">HECHO CON AMOR <span aria-label="corazón">♥</span> POR <img src="assets/bloomdate-logo.svg" alt="BloomDate" loading="lazy"></p>
+      <nav class="bloomdate-footer__links" aria-label="Canales de contacto">
+        <a href="https://wa.me/541140436324" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.5 4.1 1.6 5.9L0 24l6.5-1.7c1.7.9 3.6 1.4 5.6 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.2-3.4-8.4Zm-8.4 18.2c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 1 1 8.4 4.7Zm5.4-7.3c-.3-.1-1.8-.9-2.1-1-.3-.1-.5-.1-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-1.8-.9-3-1.6-4.2-3.7-.3-.5.3-.5.9-1.6.1-.2.1-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 3 0 1.7 1.3 3.4 1.4 3.6.2.2 2.5 3.8 6 5.3 2.2.9 3 .9 4.1.8.7-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.2-.2-.4-.3-.7-.4Z"/></svg></a>
+        <a href="https://www.instagram.com/bloomdate.invitaciones/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm10.5 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg></a>
+        <a href="https://bloomdate-site.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Sitio web"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22Zm7.9 10h-3.1a17.5 17.5 0 0 0-1.3-6A9 9 0 0 1 19.9 11ZM12 3c1.2 0 2.5 3 2.8 8H9.2C9.5 6 10.8 3 12 3ZM8.5 5a17.5 17.5 0 0 0-1.3 6H4.1A9 9 0 0 1 8.5 5ZM4.1 13h3.1a17.5 17.5 0 0 0 1.3 6A9 9 0 0 1 4.1 13Zm7.9 8c-1.2 0-2.5-3-2.8-8h5.6c-.3 5-1.6 8-2.8 8Zm3.5-2a17.5 17.5 0 0 0 1.3-6h3.1a9 9 0 0 1-4.4 6Z"/></svg></a>
+      </nav>
+      <p class="bloomdate-footer__rights">© TODOS LOS DERECHOS RESERVADOS 2026</p>
+    </footer>
+  </main>
+
+  <!-- ============ MODALES ============ -->
+  <div class="modal-backdrop" id="modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal__close" data-close aria-label="Cerrar">×</button>
+      <div data-panel="gift" hidden>
+        <p class="eyebrow">REGALOS</p>
+        <h2 id="modalTitle">Datos</h2>
+        <p><strong>Titular</strong><br>Paloma Barreto</p>
+        <p><strong>Alias</strong><br>Pqlo1408</p>
+        <p><strong>CVU</strong><br><span class="mono">0000003100022110320658</span></p>
+        <button type="button" class="pill" data-copy="Pqlo1408" data-done="ALIAS COPIADO ✓">COPIAR ALIAS</button>
+        <button type="button" class="pill" data-copy="0000003100022110320658" data-done="CVU COPIADO ✓">COPIAR CVU</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
