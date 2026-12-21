@@ -48,12 +48,24 @@
   <button class="music-toggle" id="musicToggle" type="button" aria-label="Reproducir música" hidden><span aria-hidden="true">♫</span></button>
 
   <main id="invitacion">
+    <!-- ============ INVITADO (solo con ?invite=<token>) ============ -->
+    <section class="guest-cover" aria-label="Tu invitación" aria-live="polite">
+      <img class="guest-cover__ball guest-cover__ball--top" src="assets/ball-top.jpg" alt="" aria-hidden="true">
+      <img class="guest-cover__ball guest-cover__ball--bottom" src="assets/ball-bottom.jpg" alt="" aria-hidden="true">
+      <div class="guest-cover__frame">
+        <span class="guest-cover__star reveal" aria-hidden="true">✦</span>
+        <p class="guest-cover__eyebrow reveal" style="--d:.1s">ESTA INVITACIÓN</p>
+        <p class="guest-cover__lead reveal" style="--d:.2s">fue creada especialmente para</p>
+        <p class="guest-cover__names reveal" style="--d:.35s" id="nombres-invitados"></p>
+        <span class="guest-cover__divider reveal" style="--d:.5s" aria-hidden="true"><i></i>✦<i></i></span>
+        <p class="guest-cover__places reveal" style="--d:.6s" id="cantidad-lugares"></p>
+        <p class="guest-cover__note reveal" style="--d:.72s">Me haría muy feliz<br>que seas parte de mi noche.</p>
+      </div>
+      <p class="guest-cover__scroll" aria-hidden="true">DESLIZÁ<span></span></p>
+    </section>
+
     <!-- ============ BIENVENIDA ============ -->
     <section class="welcome" aria-label="Bienvenida">
-      <div class="guest" aria-live="polite">
-        <p class="guest__names" id="nombres-invitados"></p>
-        <p class="guest__places" id="cantidad-lugares"></p>
-      </div>
       <div class="welcome__copy">
         <p class="welcome__kicker reveal">UNA NOCHE PARA RECORDAR</p>
         <h2 class="reveal" style="--d:.12s"><span>Quiero compartir</span><strong>mis <em>XV</em> con las<br>personas que<br>quiero.</strong></h2>
