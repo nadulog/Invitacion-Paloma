@@ -48,6 +48,19 @@
   <button class="music-toggle" id="musicToggle" type="button" aria-label="Reproducir música" hidden><span aria-hidden="true">♫</span></button>
 
   <main id="invitacion">
+    <!-- ============ BIENVENIDA ============ -->
+    <section class="welcome" aria-label="Bienvenida">
+      <div class="welcome__copy">
+        <p class="welcome__kicker reveal">UNA NOCHE PARA RECORDAR</p>
+        <h2 class="reveal" style="--d:.12s"><span>Quiero compartir</span><strong>mis <em>XV</em> con las<br>personas que<br>quiero.</strong></h2>
+        <p class="welcome__body reveal" style="--d:.24s">Hay momentos que se sueñan durante mucho tiempo y se guardan para siempre. Me encantaría vivir esta noche rodeada de abrazos, risas, música y todos los recuerdos que vamos a crear juntos.</p>
+      </div>
+      <div class="polaroids reveal-group" aria-label="Fotos de Paloma">
+        <figure class="polaroid polaroid--back"><img src="assets/paloma-1.jpg" alt="Paloma sentada en la escalera de un vagón antiguo" loading="lazy" decoding="async"></figure>
+        <figure class="polaroid polaroid--front"><img src="assets/paloma-2.jpg" alt="Paloma sonriendo entre estructuras blancas" loading="lazy" decoding="async"><figcaption>Paloma</figcaption></figure>
+      </div>
+    </section>
+
     <!-- ============ INVITADO (solo con ?invite=<token>) ============ -->
     <section class="guest-cover" aria-label="Tu invitación" aria-live="polite">
       <img class="guest-cover__ball guest-cover__ball--top" src="assets/ball-top.jpg" alt="" aria-hidden="true">
@@ -62,19 +75,6 @@
         <p class="guest-cover__note reveal" style="--d:.72s">Me haría muy feliz<br>que seas parte de mi noche.</p>
       </div>
       <p class="guest-cover__scroll" aria-hidden="true">DESLIZÁ<span></span></p>
-    </section>
-
-    <!-- ============ BIENVENIDA ============ -->
-    <section class="welcome" aria-label="Bienvenida">
-      <div class="welcome__copy">
-        <p class="welcome__kicker reveal">UNA NOCHE PARA RECORDAR</p>
-        <h2 class="reveal" style="--d:.12s"><span>Quiero compartir</span><strong>mis <em>XV</em> con las<br>personas que<br>quiero.</strong></h2>
-        <p class="welcome__body reveal" style="--d:.24s">Hay momentos que se sueñan durante mucho tiempo y se guardan para siempre. Me encantaría vivir esta noche rodeada de abrazos, risas, música y todos los recuerdos que vamos a crear juntos.</p>
-      </div>
-      <div class="polaroids reveal-group" aria-label="Fotos de Paloma">
-        <figure class="polaroid polaroid--back"><img src="assets/paloma-1.jpg" alt="Paloma sentada en la escalera de un vagón antiguo" loading="lazy" decoding="async"></figure>
-        <figure class="polaroid polaroid--front"><img src="assets/paloma-2.jpg" alt="Paloma sonriendo entre estructuras blancas" loading="lazy" decoding="async"><figcaption>Paloma</figcaption></figure>
-      </div>
     </section>
 
     <!-- ============ CUENTA REGRESIVA ============ -->

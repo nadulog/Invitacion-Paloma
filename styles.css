@@ -249,7 +249,6 @@ main>section .pill{pointer-events:auto}
 /* ---------- Invitado personalizado (sección tras la portada; solo con ?invite=<token>) ---------- */
 .guest-cover{display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;background:radial-gradient(80% 50% at 50% 45%,#fff6f4 0,rgba(255,246,244,0) 72%),linear-gradient(170deg,#f9e2e1 0%,#f4d3d4 55%,#efc5c8 100%)}
 .guest-cover:has(#nombres-invitados:empty){display:none}
-.guest-cover:has(#nombres-invitados:empty)+section{margin-top:0;-webkit-mask-image:none;mask-image:none}
 .guest-cover::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,#fff 0 1.1px,transparent 1.6px),radial-gradient(circle,rgba(255,255,255,.75) 0 .8px,transparent 1.3px);background-size:29px 29px,43px 43px;background-position:0 0,11px 19px;opacity:.6;pointer-events:none}
 .guest-cover__ball{position:absolute;pointer-events:none;-webkit-mask-image:radial-gradient(closest-side,#000 62%,transparent 100%);mask-image:radial-gradient(closest-side,#000 62%,transparent 100%)}
 .guest-cover__ball--top{width:min(46vw,240px);right:-14vw;top:-4svh;animation:ball-float 7s ease-in-out infinite}
