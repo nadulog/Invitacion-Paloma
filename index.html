@@ -50,6 +50,10 @@
   <main id="invitacion">
     <!-- ============ BIENVENIDA ============ -->
     <section class="welcome" aria-label="Bienvenida">
+      <div class="guest" aria-live="polite">
+        <p class="guest__names" id="nombres-invitados"></p>
+        <p class="guest__places" id="cantidad-lugares"></p>
+      </div>
       <div class="welcome__copy">
         <p class="welcome__kicker reveal">UNA NOCHE PARA RECORDAR</p>
         <h2 class="reveal" style="--d:.12s"><span>Quiero compartir</span><strong>mis <em>XV</em> con las<br>personas que<br>quiero.</strong></h2>
@@ -160,7 +164,7 @@
       <div class="stage">
         <img class="stage__img" src="assets/rsvp.jpg?v=3" alt="¿Venís? Quiero festejar esta noche con vos." loading="lazy" decoding="async">
         <p class="t t-deadline reveal">hasta el <b>15 de enero.</b></p>
-        <a class="hotspot hs-rsvp" id="rsvpBtn" href="#" target="_blank" rel="noopener noreferrer" aria-label="Confirmar asistencia"></a>
+        <a class="hotspot hs-rsvp" id="boton-confirmar" href="https://bloomdate-rsvp.netlify.app/r/cumple-xv-paloma" target="_blank" rel="noopener noreferrer" aria-label="Confirmar asistencia"></a>
       </div>
     </section>
 
@@ -192,5 +196,6 @@
   </div>
 
   <script src="script.js"></script>
+  <script src="invitation-personalization.js"></script>
 </body>
 </html>

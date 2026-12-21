@@ -3,7 +3,6 @@
 
   // ===== Datos del evento =====
   const EVENT_START = new Date("2027-02-26T21:00:00-03:00");
-  const RSVP_URL = "https://bloomdate-rsvp.netlify.app/r/cumple-xv-paloma";
   const PLAYLIST_URL = "https://open.spotify.com/playlist/6yiAHK4DJxqzT3hy6B5q0i?si=gqZYQpIdT7yh2ylMRLJkKA";
 
   const $ = (s, r = document) => r.querySelector(s);
@@ -74,7 +73,6 @@
     });
     window.open(`https://calendar.google.com/calendar/render?${p}`, "_blank", "noopener");
   });
-  $("#rsvpBtn").href = RSVP_URL;
   if (PLAYLIST_URL) {
     const b = $("#playlistBtn");
     b.hidden = false;

@@ -245,3 +245,12 @@ main>section .pill{pointer-events:auto}
 @keyframes glow{from{opacity:.3;scale:.9}to{opacity:.95;scale:1.1}}
 .disco:not(.is-playing) .disco-fx *{animation-play-state:paused}
 @media (prefers-reduced-motion:reduce){.disco-fx{display:none}}
+
+/* ---------- Invitado personalizado (se completa solo con ?invite=<token>) ---------- */
+.guest{position:relative;z-index:1;display:none;margin:0 auto clamp(12px,2.4svh,24px);padding:clamp(10px,1.8svh,16px) 18px clamp(9px,1.6svh,14px);max-width:100%;text-align:center;background:rgba(255,250,248,.72);border:1px solid rgba(176,112,116,.28);box-shadow:0 10px 26px rgba(140,80,85,.12),inset 0 0 0 4px rgba(255,255,255,.55);animation:guest-in 1s var(--ease) both}
+.guest:has(#nombres-invitados:not(:empty)){display:block}
+.guest__names::before{content:"ESTA INVITACIÓN ES PARA";display:block;margin-bottom:6px;font:600 .52rem/1 Montserrat,sans-serif;letter-spacing:.3em;color:#ad716e}
+.guest__names{font:clamp(1.7rem,7.6vw,2.3rem)/1.1 Parisienne,cursive;color:#a8656a;overflow-wrap:anywhere}
+.guest__places{margin-top:6px;font:600 .62rem/1.3 Montserrat,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#7d5452;font-variant-numeric:lining-nums}
+.guest__places:empty{display:none}
+@keyframes guest-in{from{opacity:0;transform:translateY(-10px)}}
